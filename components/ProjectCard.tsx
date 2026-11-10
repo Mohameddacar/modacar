@@ -2,8 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import Link from "next/link";
-import { ArrowUpRight, Code, Link as LinkIcon } from "lucide-react";
+import { Code, Link as LinkIcon } from "lucide-react";
 import { Project } from "@/data/projects";
 
 export function ProjectCard({ project, index }: { project: Project; index: number }) {
@@ -34,26 +33,32 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
         )}
 
         {/* Hover Action Buttons */}
-        <div className="absolute bottom-6 left-6 right-6 z-20 flex items-center justify-between translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
-          <Link
-            href={`/projects/${project.slug}`}
-            className="px-4 py-2 bg-white text-primary rounded-full text-sm font-medium hover:bg-accent-blue hover:text-white transition-colors"
-          >
-            View Case Study
-          </Link>
-          <div className="flex gap-2">
+        {(project.liveUrl || project.sourceUrl) && (
+          <div className="absolute bottom-6 left-6 right-6 z-20 flex items-center justify-end gap-2 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
             {project.liveUrl && (
-              <a href={project.liveUrl} target="_blank" className="w-9 h-9 rounded-full bg-white flex items-center justify-center text-primary hover:bg-accent-blue hover:text-white transition-colors">
-                <LinkIcon className="w-4 h-4" />
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2 bg-white text-primary rounded-full text-sm font-medium hover:bg-accent-blue hover:text-white transition-colors flex items-center gap-1.5 shadow-sm"
+              >
+                <LinkIcon className="w-3.5 h-3.5" />
+                <span>Visit Live</span>
               </a>
             )}
             {project.sourceUrl && (
-              <a href={project.sourceUrl} target="_blank" className="w-9 h-9 rounded-full bg-white flex items-center justify-center text-primary hover:bg-accent-blue hover:text-white transition-colors">
+              <a
+                href={project.sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-full bg-white flex items-center justify-center text-primary hover:bg-accent-blue hover:text-white transition-colors shadow-sm"
+                title="View Source Code"
+              >
                 <Code className="w-4 h-4" />
               </a>
             )}
           </div>
-        </div>
+        )}
       </div>
 
       {/* Content Container */}

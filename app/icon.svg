@@ -1,0 +1,28 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="288" y1="128" x2="440" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="12" flood-color="#2563EB" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Background Squircle Canvas -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <rect x="6" y="6" width="500" height="500" rx="106" stroke="#1E293B" stroke-width="12" fill="none"/>
+
+  <!-- Letters Group Perfectly Centered -->
+  <g filter="url(#glow)">
+    <!-- Letter M (Crisp Pure White) -->
+    <path d="M 72 384 V 128 H 128 L 168 258 L 208 128 H 264 V 384 H 214 V 222 L 182 322 H 154 L 122 222 V 384 H 72 Z" fill="#FFFFFF"/>
+
+    <!-- Letter D (Electric Cyan-Blue Accent) -->
+    <path d="M 292 128 H 368 C 414 128 440 156 440 204 V 308 C 440 356 414 384 368 384 H 292 V 128 Z M 344 336 H 364 C 388 336 396 324 396 298 V 214 C 396 188 388 176 364 176 H 344 V 336 Z" fill="url(#accentGrad)"/>
+  </g>
+</svg>

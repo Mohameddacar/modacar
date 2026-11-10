@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { profile } from "@/data/profile";
 import Image from "next/image";
-import { ArrowRight, Download, PlayCircle } from "lucide-react";
+import { ArrowRight, PlayCircle } from "lucide-react";
 import Link from "next/link";
 
 export function Hero() {
@@ -98,22 +98,22 @@ export function Hero() {
           >
             <Link
               href="/projects"
-              className="px-8 py-4 bg-primary text-white rounded-full font-medium hover:bg-accent-blue transition-colors flex items-center gap-2 w-full sm:w-auto justify-center group"
+              className="px-8 py-4 bg-primary text-white rounded-full font-medium hover:bg-accent-blue transition-colors flex items-center gap-2 w-full sm:w-auto justify-center group shadow-sm"
             >
               Explore My Work
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </Link>
             <a
-              href="/resume.pdf"
+              href={profile.youtube}
               target="_blank"
-              className="px-8 py-4 bg-white text-primary border border-border rounded-full font-medium hover:bg-gray-50 transition-colors flex items-center gap-2 w-full sm:w-auto justify-center"
+              rel="noopener noreferrer"
+              className="px-7 py-4 bg-white text-primary border border-border rounded-full font-medium hover:border-red-500 hover:text-red-600 transition-colors flex items-center gap-2.5 w-full sm:w-auto justify-center shadow-xs group"
             >
-              <Download className="w-4 h-4" />
-              Download CV
+              <svg className="w-4 h-4 fill-red-600 group-hover:scale-110 transition-transform" viewBox="0 0 24 24">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+              <span>Watch on YouTube</span>
             </a>
-            <button className="w-14 h-14 rounded-full border border-border flex items-center justify-center text-primary hover:text-accent-blue hover:border-accent-blue transition-colors">
-              <PlayCircle className="w-6 h-6" />
-            </button>
           </motion.div>
 
         </div>

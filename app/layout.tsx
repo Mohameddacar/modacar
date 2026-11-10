@@ -27,6 +27,13 @@ const monoFont = IBM_Plex_Mono({
 export const metadata: Metadata = {
   title: "Mohamed Dacar | Software Engineer & Applied AI Builder",
   description: "I transform operational problems, data and emerging AI technologies into useful digital products.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-icon.png",
+  },
 };
 
 export default function RootLayout({

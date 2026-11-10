@@ -2,28 +2,35 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { motion, useScroll, useMotionValueEvent } from "framer-motion";
+import { motion, useScroll, useMotionValueEvent, AnimatePresence } from "framer-motion";
 import { useState } from "react";
 import { profile } from "@/data/profile";
+import { ChevronDown, Sparkles } from "lucide-react";
 
 export function Navbar() {
   const pathname = usePathname();
   const { scrollY } = useScroll();
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [resourcesDropdownOpen, setResourcesDropdownOpen] = useState(false);
 
   useMotionValueEvent(scrollY, "change", (latest) => {
     setScrolled(latest > 50);
   });
 
+  // Note: Experience and Courses are hidden from public menus per privacy preferences,
+  // but preserved intact in the codebase to re-enable whenever needed.
+  // { href: "/experience", label: "Experience" },
+  // { href: "/courses", label: "Courses" },
   const links = [
     { href: "/", label: "Home" },
     { href: "/about", label: "About" },
     { href: "/projects", label: "Projects" },
-    { href: "/experience", label: "Experience" },
-    { href: "/courses", label: "Courses" },
     { href: "/contact", label: "Contact" },
   ];
+
+  const isResourcesActive =
+    pathname.startsWith("/resources") || pathname.startsWith("/prompts");
 
   return (
     <>
@@ -42,8 +49,9 @@ export function Navbar() {
           >
             {/* Logo */}
             <Link href="/" className="flex items-center gap-3 group">
-              <div className="w-10 h-10 rounded-full bg-accent-blue text-white flex items-center justify-center font-serif text-xl overflow-hidden relative">
-                <span className="relative z-10">M</span>
+              <div className="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center font-heading font-black text-sm tracking-tighter border border-border/50 shadow-xs group-hover:scale-105 transition-transform">
+                <span className="text-white">M</span>
+                <span className="text-accent-blue">D</span>
               </div>
               <div className="hidden md:flex flex-col">
                 <span className="font-heading font-bold text-sm tracking-tight text-primary">
@@ -54,30 +62,132 @@ export function Navbar() {
 
             {/* Desktop Nav */}
             <div className="hidden lg:flex items-center gap-1 bg-background/50 rounded-full p-1 border border-border/50">
-              {links.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className={`relative px-4 py-2 text-sm font-medium rounded-full transition-colors ${
-                    pathname === link.href
-                      ? "text-primary"
-                      : "text-secondary hover:text-primary"
+              <Link
+                href="/"
+                className={`relative px-4 py-2 text-sm font-medium rounded-full transition-colors ${
+                  pathname === "/" ? "text-primary" : "text-secondary hover:text-primary"
+                }`}
+              >
+                {pathname === "/" && (
+                  <motion.div
+                    layoutId="activeNav"
+                    className="absolute inset-0 bg-white shadow-sm rounded-full -z-10"
+                    transition={{ type: "spring", stiffness: 300, damping: 30 }}
+                  />
+                )}
+                Home
+              </Link>
+
+              <Link
+                href="/about"
+                className={`relative px-4 py-2 text-sm font-medium rounded-full transition-colors ${
+                  pathname === "/about" ? "text-primary" : "text-secondary hover:text-primary"
+                }`}
+              >
+                {pathname === "/about" && (
+                  <motion.div
+                    layoutId="activeNav"
+                    className="absolute inset-0 bg-white shadow-sm rounded-full -z-10"
+                    transition={{ type: "spring", stiffness: 300, damping: 30 }}
+                  />
+                )}
+                About
+              </Link>
+
+              <Link
+                href="/projects"
+                className={`relative px-4 py-2 text-sm font-medium rounded-full transition-colors ${
+                  pathname === "/projects" ? "text-primary" : "text-secondary hover:text-primary"
+                }`}
+              >
+                {pathname === "/projects" && (
+                  <motion.div
+                    layoutId="activeNav"
+                    className="absolute inset-0 bg-white shadow-sm rounded-full -z-10"
+                    transition={{ type: "spring", stiffness: 300, damping: 30 }}
+                  />
+                )}
+                Projects
+              </Link>
+
+              {/* Resources Dropdown */}
+              <div
+                className="relative"
+                onMouseEnter={() => setResourcesDropdownOpen(true)}
+                onMouseLeave={() => setResourcesDropdownOpen(false)}
+              >
+                <button
+                  onClick={() => setResourcesDropdownOpen(!resourcesDropdownOpen)}
+                  className={`relative px-4 py-2 text-sm font-medium rounded-full transition-colors flex items-center gap-1.5 ${
+                    isResourcesActive ? "text-primary" : "text-secondary hover:text-primary"
                   }`}
                 >
-                  {pathname === link.href && (
+                  {isResourcesActive && (
                     <motion.div
                       layoutId="activeNav"
                       className="absolute inset-0 bg-white shadow-sm rounded-full -z-10"
-                      transition={{
-                        type: "spring",
-                        stiffness: 300,
-                        damping: 30,
-                      }}
+                      transition={{ type: "spring", stiffness: 300, damping: 30 }}
                     />
                   )}
-                  {link.label}
-                </Link>
-              ))}
+                  <span>Resources</span>
+                  <ChevronDown
+                    className={`w-3.5 h-3.5 transition-transform duration-200 ${
+                      resourcesDropdownOpen ? "rotate-180" : ""
+                    }`}
+                  />
+                </button>
+
+                <AnimatePresence>
+                  {resourcesDropdownOpen && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 6, scale: 0.96 }}
+                      animate={{ opacity: 1, y: 0, scale: 1 }}
+                      exit={{ opacity: 0, y: 6, scale: 0.96 }}
+                      transition={{ duration: 0.15 }}
+                      className="absolute top-full left-0 mt-2 w-72 bg-white rounded-2xl shadow-xl border border-border p-2 z-50"
+                    >
+                      <Link
+                        href="/resources/prompts"
+                        onClick={() => setResourcesDropdownOpen(false)}
+                        className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-gray-50 transition-colors group"
+                      >
+                        <div className="w-9 h-9 rounded-xl bg-accent-blue/10 text-accent-blue flex items-center justify-center shrink-0 group-hover:bg-accent-blue group-hover:text-white transition-colors">
+                          <Sparkles className="w-4 h-4" />
+                        </div>
+                        <div>
+                          <div className="flex items-center gap-1.5">
+                            <span className="font-heading font-bold text-xs text-primary group-hover:text-accent-blue transition-colors">
+                              Prompt Library
+                            </span>
+                            <span className="text-[10px] font-mono text-accent-blue bg-accent-blue/10 px-1.5 py-0.5 rounded-full">
+                              Interactive
+                            </span>
+                          </div>
+                          <p className="text-[11px] text-secondary mt-0.5 leading-snug">
+                            Battle-tested dynamic prompts for data, code & AI workflows.
+                          </p>
+                        </div>
+                      </Link>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+
+              <Link
+                href="/contact"
+                className={`relative px-4 py-2 text-sm font-medium rounded-full transition-colors ${
+                  pathname === "/contact" ? "text-primary" : "text-secondary hover:text-primary"
+                }`}
+              >
+                {pathname === "/contact" && (
+                  <motion.div
+                    layoutId="activeNav"
+                    className="absolute inset-0 bg-white shadow-sm rounded-full -z-10"
+                    transition={{ type: "spring", stiffness: 300, damping: 30 }}
+                  />
+                )}
+                Contact
+              </Link>
             </div>
 
             {/* Right Actions */}
@@ -111,8 +221,12 @@ export function Navbar() {
       {mobileMenuOpen && (
         <div className="fixed inset-0 z-[60] bg-white flex flex-col">
           <div className="flex items-center justify-between p-6">
-            <Link href="/" className="font-serif text-2xl text-primary" onClick={() => setMobileMenuOpen(false)}>
-              M.
+            <Link href="/" className="flex items-center gap-2.5" onClick={() => setMobileMenuOpen(false)}>
+              <div className="w-9 h-9 rounded-xl bg-primary text-white flex items-center justify-center font-heading font-black text-xs tracking-tighter">
+                <span className="text-white">M</span>
+                <span className="text-accent-blue">D</span>
+              </div>
+              <span className="font-heading font-bold text-lg text-primary">{profile.name}</span>
             </Link>
             <button
               onClick={() => setMobileMenuOpen(false)}
@@ -125,25 +239,62 @@ export function Navbar() {
               </svg>
             </button>
           </div>
-          <div className="flex flex-col px-6 pt-8 gap-6">
-            {links.map((link, i) => (
-              <motion.div
-                key={link.href}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.1 }}
+          <div className="flex flex-col px-6 pt-4 gap-5">
+            <Link
+              href="/"
+              onClick={() => setMobileMenuOpen(false)}
+              className={`text-3xl font-heading font-bold ${
+                pathname === "/" ? "text-accent-blue" : "text-primary"
+              }`}
+            >
+              Home
+            </Link>
+            <Link
+              href="/about"
+              onClick={() => setMobileMenuOpen(false)}
+              className={`text-3xl font-heading font-bold ${
+                pathname === "/about" ? "text-accent-blue" : "text-primary"
+              }`}
+            >
+              About
+            </Link>
+            <Link
+              href="/projects"
+              onClick={() => setMobileMenuOpen(false)}
+              className={`text-3xl font-heading font-bold ${
+                pathname === "/projects" ? "text-accent-blue" : "text-primary"
+              }`}
+            >
+              Projects
+            </Link>
+
+            {/* Mobile Resources Section */}
+            <div className="pt-2 pb-2">
+              <span className="text-xs font-mono text-secondary uppercase tracking-wider block mb-2">
+                Resources
+              </span>
+              <Link
+                href="/resources/prompts"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center gap-2.5 py-2 text-2xl font-heading font-bold text-primary hover:text-accent-blue"
               >
-                <Link
-                  href={link.href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={`text-4xl font-heading font-bold ${
-                    pathname === link.href ? "text-accent-blue" : "text-primary"
-                  }`}
-                >
-                  {link.label}
-                </Link>
-              </motion.div>
-            ))}
+                <Sparkles className="w-5 h-5 text-accent-blue" />
+                <span>Prompt Library</span>
+                <span className="text-[10px] font-mono text-accent-blue bg-accent-blue/10 px-2 py-0.5 rounded-full ml-1">
+                  New
+                </span>
+              </Link>
+            </div>
+
+            <Link
+              href="/contact"
+              onClick={() => setMobileMenuOpen(false)}
+              className={`text-3xl font-heading font-bold ${
+                pathname === "/contact" ? "text-accent-blue" : "text-primary"
+              }`}
+            >
+              Contact
+            </Link>
           </div>
           <div className="mt-auto p-6 pb-12">
             <a

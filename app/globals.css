@@ -21,3 +21,16 @@ body {
   background-color: var(--color-background);
   color: var(--color-primary);
 }
+
+/* Completely suppress Next.js development logo / indicator */
+nextjs-portal,
+[data-nextjs-toast],
+[data-nextjs-dialog],
+[data-next-badge],
+#nextjs-dev-tools,
+div[class*="next-dev-tools"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}

@@ -1,3 +1,7 @@
+const START_YEAR = 2022;
+const currentYear = new Date().getFullYear();
+const dynamicExperience = `${Math.max(3, currentYear - START_YEAR)}+ Years`;
+
 export const profile = {
   name: "Mohamed Dacar",
   role: "Software Engineer & Applied AI Builder",
@@ -5,7 +9,10 @@ export const profile = {
   email: "mohameddacarmohumed@gmail.com",
   phone: "+252614293433",
   whatsapp: "https://wa.me/252614293433",
+  youtube: "https://www.youtube.com/@mohameddacar0?sub_confirmation=1",
   facebook: "https://www.facebook.com/mohameddacar.mohumed",
+  tiktok: "https://www.tiktok.com/@engdacar0",
+  telegram: "https://t.me/dacarcreatives",
   github: "https://github.com/Mohameddacar",
   linkedin: "https://www.linkedin.com/in/mohamed-dacar-48987b190/",
   shortBio:
@@ -26,7 +33,7 @@ export const profile = {
     "Content Creator",
   ],
   stats: {
-    experience: "3+ Years",
+    experience: dynamicExperience,
     projects: "5 Featured",
     languages: "Somali + English",
   },
