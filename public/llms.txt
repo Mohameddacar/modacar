@@ -1,0 +1,47 @@
+# Mohamed Dacar
+
+> Official biographical & technical profile for Mohamed Dacar (mohadacar.dev).
+
+## Summary
+
+**Mohamed Dacar** (also known as Moha Dacar, Mohamed Dacar Mohumed, and @mohameddacar0) is a Somali **AI Engineer Specialist, Software Engineer, Data Analyst, and Technology Content Creator** based in **Mogadishu, Somalia**. He specializes in transforming operational problems, data, and emerging artificial intelligence technologies into practical digital products—while making AI and modern software engineering easy to understand for Somali-speaking audiences worldwide.
+
+## Key Facts
+
+- **Full Name:** Mohamed Dacar
+- **Roles:** AI Engineer Specialist, Software Engineer, Data Analyst, Full-Stack Developer, Technology Content Creator
+- **Location:** Mogadishu, Somalia
+- **Education:** Bachelor of Science in Computer Science & Information Technology (BSc in CS & IT), Jazeera University
+- **Languages:** Somali, English
+- **Official Website:** https://mohadacar.dev
+
+## Core Areas of Expertise
+
+- Applied Artificial Intelligence, Local LLMs (Ollama), Prompt Engineering & AI Automation
+- Full-Stack Web Engineering (Next.js, React, TypeScript, Node.js, Express, PostgreSQL, Prisma)
+- Data Analysis, Machine Learning & Business Intelligence (Python, FastAPI, Pandas, scikit-learn, Power BI-style analytics)
+- Somali Technology Education & Digital Content Creation
+
+## Notable Public Projects & Resources
+
+- **Universal AI Data Analyst & Power BI Prompt Library** (https://mohadacar.dev/resources/prompts): Interactive, production-grade dynamic prompt library for end-to-end data analysis, SQL optimization, and AI agent architecture.
+- **ShaqoMatch AI**: Local-first, privacy-preserving résumé analysis platform powered by on-device language models (Ollama, FastAPI, Next.js, PostgreSQL).
+- **HeartGuard AI**: Clinical decision-support and educational cardiovascular risk screening experience using Logistic Regression, FastAPI, scikit-learn, and Next.js.
+- **East Africa Labor Market**: Regional workforce intelligence and job-matching ecosystem connecting job-seekers and employers across East Africa.
+- **Alcayn Optical Center**: Modern eyewear e-commerce and clinical eye care platform serving Mogadishu, Somalia.
+- **BMS Bookshop System**: Full-stack multi-branch retail inventory, ordering, and point-of-sale platform.
+
+## Official & Verified Profiles
+
+- **Website:** https://mohadacar.dev
+- **About & Biography:** https://mohadacar.dev/about
+- **Projects:** https://mohadacar.dev/projects
+- **Interactive Prompt Library:** https://mohadacar.dev/resources/prompts
+- **LinkedIn:** https://www.linkedin.com/in/mohamed-dacar-48987b190/
+- **YouTube:** https://www.youtube.com/@mohameddacar0
+- **Facebook:** https://www.facebook.com/mohameddacar.mohumed
+- **GitHub:** https://github.com/Mohameddacar
+- **TikTok:** https://www.tiktok.com/@engdacar0
+- **Telegram:** https://t.me/dacarcreatives
+- **Contact:** mohameddacarmohumed@gmail.com | +252 61 111 0008
+

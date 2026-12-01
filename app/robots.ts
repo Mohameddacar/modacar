@@ -11,9 +11,21 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
         disallow: ["/experience", "/courses"],
       },
+      {
+        userAgent: [
+          "OAI-SearchBot",
+          "GPTBot",
+          "ChatGPT-User",
+          "PerplexityBot",
+          "Google-Extended",
+          "ClaudeBot",
+          "Applebot",
+        ],
+        allow: "/",
+        disallow: ["/experience", "/courses"],
+      },
     ],
     sitemap: `${profile.siteUrl}/sitemap.xml`,
     host: profile.siteUrl,
   };
 }
-

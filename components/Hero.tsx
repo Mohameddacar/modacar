@@ -52,7 +52,7 @@ export function Hero() {
               >
                 <Image
                   src="/images/dacar.png"
-                  alt="Mohamed Dacar"
+                  alt="Mohamed Dacar — AI Engineer Specialist, Software Engineer and Somali Tech Content Creator in Mogadishu, Somalia"
                   fill
                   className="object-contain object-bottom"
                   priority

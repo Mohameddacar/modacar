@@ -33,8 +33,8 @@ export default function Contact() {
               <div className="bg-white p-8 rounded-3xl border border-border shadow-sm flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
                 <div className="w-32 h-32 rounded-full bg-gray-100 overflow-hidden relative shrink-0">
                   <Image
-                    src="/images/dacar.png"
-                    alt="Mohamed Dacar"
+                    src="/images/mohamed-dacar-suit.jpg"
+                    alt="Mohamed Dacar — AI Engineer Specialist, Software Engineer and Content Creator in Mogadishu, Somalia"
                     fill
                     className="object-cover object-top"
                   />

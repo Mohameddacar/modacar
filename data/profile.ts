@@ -14,11 +14,18 @@ export const profile = {
   ],
   siteUrl: "https://mohadacar.dev",
   portraitImage: "https://mohadacar.dev/images/mohamed-dacar-suit.jpg",
-  role: "Software Engineer & Applied AI Builder",
+  portraitImages: [
+    "https://mohadacar.dev/images/mohamed-dacar-suit.jpg",
+    "https://mohadacar.dev/images/dacar.png",
+  ],
+  role: "AI Engineer Specialist, Software Engineer & Content Creator",
+  headline: "Content Creator, AI Engineer Specialist & Software Engineer",
   location: "Mogadishu, Somalia",
   city: "Mogadishu",
   country: "Somalia",
   countryCode: "SO",
+  almaMater: "Jazeera University",
+  degree: "BSc in Computer Science & Information Technology",
   email: "mohameddacarmohumed@gmail.com",
   phone: "+252611110008",
   whatsapp: "https://wa.me/252611110008",
@@ -50,9 +57,40 @@ export const profile = {
     "Somali Technology Education",
   ],
   shortBio:
-    "I transform operational problems, data and emerging AI technologies into useful digital products—while making complex technology easier to understand.",
+    "AI Engineer Specialist, Software Engineer, and Somali Tech Content Creator based in Mogadishu, Somalia—transforming operational problems, data, and AI into real-world digital products.",
   fullBio:
-    "I am Mohamed Dacar, a Computer Science graduate (BSc in CS & IT), software developer and applied AI builder based in Mogadishu. My journey combines university education, structured software training, internships, professional technology roles and independent product development. I learn continuously, but I measure progress through what I can build, explain and improve.",
+    "Mohamed Dacar is a Somali AI Engineer Specialist, Software Engineer, Data Analyst, and Technology Content Creator based in Mogadishu, Somalia. He is best known for building practical full-stack software systems and applied artificial intelligence solutions—and for making AI, data analytics, and modern technology accessible to Somali-speaking audiences worldwide.",
+  encyclopedicSections: [
+    {
+      heading: "Education and Technical Foundation",
+      body: "Mohamed Dacar holds a Bachelor of Science in Computer Science and Information Technology (BSc in CS & IT) from Jazeera University in Mogadishu, Somalia. Alongside his university degree, he completed specialized training in full-stack software engineering, modern web architectures, data analysis, and applied machine learning—focusing on turning theory into deployed, production-ready products.",
+    },
+    {
+      heading: "AI Engineering and Software Development",
+      body: "Specializing in applied artificial intelligence, full-stack web engineering (Next.js, TypeScript, Python, FastAPI, PostgreSQL), and business intelligence, Mohamed Dacar designs software built around real operational problems. His portfolio spans local-first AI tools like ShaqoMatch AI (on-device résumé analysis using local LLMs), HeartGuard AI (cardiovascular risk screening powered by scikit-learn and FastAPI), regional platforms like East Africa Labor Market, e-commerce solutions such as Alcayn Optical Center, and open resources like his interactive AI & Data Analysis Prompt Library on mohadacar.dev.",
+    },
+    {
+      heading: "Content Creation and Somali Technology Education",
+      body: "Beyond software engineering, Mohamed Dacar is an active technology educator and digital content creator producing practical Somali-language tutorials, explainers, and guides on artificial intelligence, data workflows, productivity, and software development. Through his official channels on YouTube (@mohameddacar0), Facebook (mohameddacar.mohumed), TikTok (@engdacar0), and Telegram (@dacarcreatives), he empowers students, developers, and entrepreneurs across Somalia and the East African diaspora to adopt emerging AI tools effectively.",
+    },
+  ],
+  faqs: [
+    {
+      question: "Who is Mohamed Dacar?",
+      answer:
+        "Mohamed Dacar is a Somali AI Engineer Specialist, Software Engineer, Data Analyst, and Technology Content Creator based in Mogadishu, Somalia. He holds a BSc in Computer Science & IT from Jazeera University and builds applied AI products, full-stack web systems, and Somali technology education content.",
+    },
+    {
+      question: "What is Mohamed Dacar known for?",
+      answer:
+        "Mohamed Dacar is known for building real-world applied AI and full-stack digital products (such as ShaqoMatch AI, HeartGuard AI, and East Africa Labor Market), curating an interactive AI & Data Analysis Prompt Library at mohadacar.dev, and creating accessible Somali-language tech and AI educational videos.",
+    },
+    {
+      question: "Where can I find Mohamed Dacar's official website and social profiles?",
+      answer:
+        "Mohamed Dacar's official website is mohadacar.dev. His verified social channels include YouTube (@mohameddacar0), LinkedIn (mohamed-dacar-48987b190), Facebook (mohameddacar.mohumed), GitHub (Mohameddacar), TikTok (@engdacar0), and Telegram (@dacarcreatives).",
+    },
+  ],
   principles: [
     "Build for a real user and problem.",
     "Make complex systems understandable.",

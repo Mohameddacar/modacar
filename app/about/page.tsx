@@ -35,22 +35,31 @@ export default function About() {
                 className="w-full aspect-[4/5] bg-gray-100 rounded-3xl overflow-hidden relative"
               >
                 <Image
-                  src="/images/dacar.png"
-                  alt="Mohamed Dacar"
+                  src="/images/mohamed-dacar-suit.jpg"
+                  alt="Mohamed Dacar — AI Engineer Specialist, Software Engineer and Somali Tech Content Creator in Mogadishu, Somalia"
                   fill
-                  className="object-cover"
+                  priority
+                  className="object-cover object-top"
                 />
               </motion.div>
 
               <div className="bg-white p-8 rounded-3xl border border-border shadow-sm">
                 <h3 className="font-heading font-bold text-lg mb-6 border-b border-border pb-4">Snapshot</h3>
                 <ul className="space-y-4">
-                  <li className="flex items-center gap-3 text-secondary">
-                    <MapPin className="w-5 h-5 text-primary" />
+                  <li className="flex items-start gap-3 text-secondary">
+                    <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                     <span>{profile.location}</span>
                   </li>
-                  <li className="flex items-center gap-3 text-secondary">
-                    <span className="w-5 h-5 flex items-center justify-center font-bold text-primary">AA</span>
+                  <li className="flex items-start gap-3 text-secondary">
+                    <span className="w-5 h-5 flex items-center justify-center font-bold text-primary shrink-0">AI</span>
+                    <span>{profile.role}</span>
+                  </li>
+                  <li className="flex items-start gap-3 text-secondary">
+                    <span className="w-5 h-5 flex items-center justify-center font-bold text-primary shrink-0">CS</span>
+                    <span>{profile.degree} — {profile.almaMater}</span>
+                  </li>
+                  <li className="flex items-start gap-3 text-secondary">
+                    <span className="w-5 h-5 flex items-center justify-center font-bold text-primary shrink-0">AA</span>
                     <span>{profile.stats.languages}</span>
                   </li>
                 </ul>
@@ -149,16 +158,29 @@ export default function About() {
 
             {/* Right Column: Bio & Principles */}
             <div className="lg:col-span-7">
-              <motion.div
+              <motion.article
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
-                className="prose prose-lg prose-headings:font-heading prose-headings:text-primary prose-p:text-secondary max-w-none mb-16"
+                className="max-w-none mb-16 space-y-10"
               >
                 <p className="text-2xl font-serif text-primary leading-relaxed">
                   {profile.fullBio}
                 </p>
-              </motion.div>
+
+                <div className="space-y-8 border-t border-border pt-8">
+                  {profile.encyclopedicSections.map((section) => (
+                    <section key={section.heading} className="space-y-3">
+                      <h2 className="text-2xl font-heading font-bold text-primary">
+                        {section.heading}
+                      </h2>
+                      <p className="text-base md:text-lg text-secondary leading-relaxed">
+                        {section.body}
+                      </p>
+                    </section>
+                  ))}
+                </div>
+              </motion.article>
 
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
