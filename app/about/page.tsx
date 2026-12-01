@@ -63,7 +63,7 @@ export default function About() {
                     <a
                       href={profile.youtube}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="me noopener noreferrer"
                       className="flex items-center justify-between p-3 rounded-2xl border border-border hover:border-red-500/40 hover:bg-red-50/30 transition-all group"
                     >
                       <div className="flex items-center gap-3">
@@ -84,7 +84,7 @@ export default function About() {
                     <a
                       href={profile.facebook}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="me noopener noreferrer"
                       className="flex items-center justify-between p-3 rounded-2xl border border-border hover:border-blue-600/40 hover:bg-blue-50/30 transition-all group"
                     >
                       <div className="flex items-center gap-3">
@@ -105,7 +105,7 @@ export default function About() {
                     <a
                       href={profile.tiktok}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="me noopener noreferrer"
                       className="flex items-center justify-between p-3 rounded-2xl border border-border hover:border-black/40 hover:bg-gray-50 transition-all group"
                     >
                       <div className="flex items-center gap-3">
@@ -126,7 +126,7 @@ export default function About() {
                     <a
                       href={profile.telegram}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="me noopener noreferrer"
                       className="flex items-center justify-between p-3 rounded-2xl border border-border hover:border-[#229ED9]/40 hover:bg-sky-50/30 transition-all group"
                     >
                       <div className="flex items-center gap-3">

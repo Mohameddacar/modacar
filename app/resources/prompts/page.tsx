@@ -448,7 +448,7 @@ export default function PromptsPage() {
               </p>
             </div>
             <a
-              href="https://wa.me/252614293433"
+              href="https://wa.me/252611110008"
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-3 bg-primary text-white rounded-full text-sm font-medium hover:bg-accent-blue transition-colors whitespace-nowrap flex items-center gap-2 shrink-0 shadow-sm"

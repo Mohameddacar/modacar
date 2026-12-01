@@ -52,8 +52,8 @@ export function Footer() {
             <h3 className="font-heading font-bold text-primary mb-6">Connect</h3>
             <ul className="flex flex-col gap-4">
               <li>
-                <a href={profile.whatsapp || "https://wa.me/252614293433"} target="_blank" rel="noopener noreferrer" className="text-secondary hover:text-accent-blue transition-colors flex items-center gap-1 group">
-                  Direct Chat (+252 61 429 3433) <ArrowUpRight className="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+                <a href={profile.whatsapp || "https://wa.me/252611110008"} target="_blank" rel="noopener noreferrer" className="text-secondary hover:text-accent-blue transition-colors flex items-center gap-1 group">
+                  Direct Chat (+252 61 111 0008) <ArrowUpRight className="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                 </a>
               </li>
               <li>
@@ -62,32 +62,32 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href={profile.youtube} target="_blank" rel="noopener noreferrer" className="text-secondary hover:text-red-600 transition-colors flex items-center gap-1 group">
+                <a href={profile.youtubeCanonical} target="_blank" rel="me noopener noreferrer" className="text-secondary hover:text-red-600 transition-colors flex items-center gap-1 group">
                   YouTube <ArrowUpRight className="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                 </a>
               </li>
               <li>
-                <a href={profile.facebook} target="_blank" rel="noopener noreferrer" className="text-secondary hover:text-blue-600 transition-colors flex items-center gap-1 group">
+                <a href={profile.facebook} target="_blank" rel="me noopener noreferrer" className="text-secondary hover:text-blue-600 transition-colors flex items-center gap-1 group">
                   Facebook <ArrowUpRight className="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                 </a>
               </li>
               <li>
-                <a href={profile.tiktok} target="_blank" rel="noopener noreferrer" className="text-secondary hover:text-primary transition-colors flex items-center gap-1 group">
+                <a href={profile.tiktok} target="_blank" rel="me noopener noreferrer" className="text-secondary hover:text-primary transition-colors flex items-center gap-1 group">
                   TikTok <ArrowUpRight className="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                 </a>
               </li>
               <li>
-                <a href={profile.telegram} target="_blank" rel="noopener noreferrer" className="text-secondary hover:text-sky-500 transition-colors flex items-center gap-1 group">
+                <a href={profile.telegram} target="_blank" rel="me noopener noreferrer" className="text-secondary hover:text-sky-500 transition-colors flex items-center gap-1 group">
                   Telegram <ArrowUpRight className="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                 </a>
               </li>
               <li>
-                <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="text-secondary hover:text-accent-blue transition-colors flex items-center gap-1 group">
+                <a href={profile.linkedin} target="_blank" rel="me noopener noreferrer" className="text-secondary hover:text-accent-blue transition-colors flex items-center gap-1 group">
                   LinkedIn <ArrowUpRight className="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                 </a>
               </li>
               <li>
-                <a href={profile.github} target="_blank" rel="noopener noreferrer" className="text-secondary hover:text-accent-blue transition-colors flex items-center gap-1 group">
+                <a href={profile.github} target="_blank" rel="me noopener noreferrer" className="text-secondary hover:text-accent-blue transition-colors flex items-center gap-1 group">
                   GitHub <ArrowUpRight className="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                 </a>
               </li>

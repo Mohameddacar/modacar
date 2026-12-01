@@ -54,7 +54,7 @@ export default function Contact() {
                 <h3 className="font-heading font-bold text-xl text-primary border-b border-border pb-4">Social & Quick Contact</h3>
                 <div className="flex flex-col gap-4">
                   <a
-                    href={profile.whatsapp || "https://wa.me/252614293433"}
+                    href={profile.whatsapp || "https://wa.me/252611110008"}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-between p-4 bg-emerald-500/10 border border-emerald-500/20 rounded-xl hover:bg-emerald-500/20 transition-all group"
@@ -63,26 +63,30 @@ export default function Contact() {
                       <span className="font-medium text-emerald-800">Direct Chat & Call</span>
                     </div>
                     <span className="text-sm font-mono text-emerald-700 flex items-center gap-1">
-                      +252 61 429 3433
+                      +252 61 111 0008
                       <ArrowUpRight className="w-4 h-4" />
                     </span>
                   </a>
-                  <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 bg-white rounded-xl border border-border hover:border-accent-blue hover:shadow-sm transition-all group">
+                  <a href={profile.linkedin} target="_blank" rel="me noopener noreferrer" className="flex items-center justify-between p-4 bg-white rounded-xl border border-border hover:border-accent-blue hover:shadow-sm transition-all group">
                     <span className="font-medium text-primary group-hover:text-accent-blue transition-colors">LinkedIn</span>
                     <ArrowUpRight className="w-5 h-5 text-secondary group-hover:text-accent-blue transition-colors" />
                   </a>
-                  <a href={profile.github} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-4 bg-white rounded-xl border border-border hover:border-accent-blue hover:shadow-sm transition-all group">
-                    <span className="font-medium text-primary group-hover:text-accent-blue transition-colors">GitHub</span>
-                    <ArrowUpRight className="w-5 h-5 text-secondary group-hover:text-accent-blue transition-colors" />
+                  <a href={profile.youtubeCanonical} target="_blank" rel="me noopener noreferrer" className="flex items-center justify-between p-4 bg-white rounded-xl border border-border hover:border-red-500 hover:shadow-sm transition-all group">
+                    <span className="font-medium text-primary group-hover:text-red-600 transition-colors">YouTube (@mohameddacar0)</span>
+                    <ArrowUpRight className="w-5 h-5 text-secondary group-hover:text-red-600 transition-colors" />
                   </a>
                   <a
-                    href={profile.facebook || "https://www.facebook.com/mohameddacar.mohumed"}
+                    href={profile.facebook}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="me noopener noreferrer"
                     className="flex items-center justify-between p-4 bg-white rounded-xl border border-border hover:border-[#1877F2] hover:shadow-sm transition-all group"
                   >
                     <span className="font-medium text-primary group-hover:text-[#1877F2] transition-colors">Facebook</span>
                     <ArrowUpRight className="w-5 h-5 text-secondary group-hover:text-[#1877F2] transition-colors" />
+                  </a>
+                  <a href={profile.github} target="_blank" rel="me noopener noreferrer" className="flex items-center justify-between p-4 bg-white rounded-xl border border-border hover:border-accent-blue hover:shadow-sm transition-all group">
+                    <span className="font-medium text-primary group-hover:text-accent-blue transition-colors">GitHub</span>
+                    <ArrowUpRight className="w-5 h-5 text-secondary group-hover:text-accent-blue transition-colors" />
                   </a>
                 </div>
               </div>

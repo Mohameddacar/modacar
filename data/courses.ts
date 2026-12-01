@@ -254,7 +254,7 @@ export const courses: Course[] = [
       "Step-by-Step High-Definition Video Modules",
       "Complete Source Code & Project Starter Repositories",
       "Vibe Coding Prompt Templates & Cheatsheets",
-      "1-on-1 Direct Support & Code Debugging (+252 61 429 3433)",
+      "1-on-1 Direct Support & Code Debugging (+252 61 111 0008)",
       "Official Certificate of Course Completion",
       "Lifetime Access to Course Materials & Future Updates",
     ],
@@ -479,7 +479,7 @@ export const courses: Course[] = [
       "Private 1-on-1 Video Consultation & Strategy Calls",
       "Line-by-line GitHub Code Reviews & Audits",
       "Custom Tailored Execution Roadmap",
-      "Priority Daily Direct Access (+252 61 429 3433)",
+      "Priority Daily Direct Access (+252 61 111 0008)",
       "Vibe Coding Prompt Templates & Freelance Proposals",
     ],
     whatsappMessage:

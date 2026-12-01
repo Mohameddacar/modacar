@@ -40,7 +40,7 @@ export default function CoursesPage() {
       ? courses
       : courses.filter((c) => c.category === selectedCategory);
 
-  const featuredWhatsappUrl = `https://wa.me/252614293433?text=${encodeURIComponent(
+  const featuredWhatsappUrl = `https://wa.me/252611110008?text=${encodeURIComponent(
     featuredCourse.whatsappMessage
   )}`;
 
@@ -232,7 +232,7 @@ export default function CoursesPage() {
           {/* Courses Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
             {filteredCourses.map((course) => {
-              const whatsappUrl = `https://wa.me/252614293433?text=${encodeURIComponent(
+              const whatsappUrl = `https://wa.me/252611110008?text=${encodeURIComponent(
                 course.whatsappMessage
               )}`;
 
@@ -349,7 +349,7 @@ export default function CoursesPage() {
               </p>
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <a
-                  href={`https://wa.me/252614293433?text=${encodeURIComponent(
+                  href={`https://wa.me/252611110008?text=${encodeURIComponent(
                     "Hi Mohamed, I would like to inquire about your courses or customized software training!"
                   )}`}
                   target="_blank"
@@ -357,7 +357,7 @@ export default function CoursesPage() {
                   className="inline-flex items-center gap-2.5 px-8 py-4 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full font-semibold transition-all shadow-lg text-sm sm:text-base"
                 >
                   <MessageCircle className="w-5 h-5" />
-                  Direct Chat (+252 61 429 3433)
+                  Direct Chat (+252 61 111 0008)
                 </a>
                 <a
                   href={`mailto:${profile.email}`}

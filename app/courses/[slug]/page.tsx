@@ -44,7 +44,7 @@ export default async function CourseDetailPage({
     notFound();
   }
 
-  const whatsappEnrollUrl = `https://wa.me/252614293433?text=${encodeURIComponent(
+  const whatsappEnrollUrl = `https://wa.me/252611110008?text=${encodeURIComponent(
     course.whatsappMessage
   )}`;
 
@@ -248,7 +248,7 @@ export default async function CourseDetailPage({
                     className="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 bg-white text-emerald-900 font-bold rounded-full hover:bg-emerald-50 transition-colors shadow-md text-sm sm:text-base text-center"
                   >
                     <MessageCircle className="w-5 h-5 text-emerald-600 shrink-0" />
-                    <span>Join Waitlist (+252 61 429 3433)</span>
+                    <span>Join Waitlist (+252 61 111 0008)</span>
                   </a>
                   <p className="text-center text-xs text-emerald-200 mt-2 font-mono">
                     Ku biir liiska hore si aad noogu soo biirto
@@ -449,7 +449,7 @@ export default async function CourseDetailPage({
                 </a>
 
                 <p className="text-center text-xs text-secondary font-mono">
-                  Direct Contact: <strong className="text-primary font-sans">+252 61 429 3433</strong>
+                  Direct Contact: <strong className="text-primary font-sans">+252 61 111 0008</strong>
                 </p>
 
                 <div className="border-t border-border pt-5 space-y-3">
@@ -684,7 +684,7 @@ export default async function CourseDetailPage({
                       className="inline-flex items-center gap-2 px-7 py-3.5 bg-white text-emerald-800 font-bold rounded-full hover:bg-emerald-50 transition-colors shadow-md text-sm sm:text-base"
                     >
                       <MessageCircle className="w-5 h-5 text-emerald-600" />
-                      Ka Hel Casharrada Toos (+252 61 429 3433)
+                      Ka Hel Casharrada Toos (+252 61 111 0008)
                     </a>
                   </div>
                 </div>
