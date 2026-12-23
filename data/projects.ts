@@ -14,9 +14,10 @@ export type Project = {
   solution?: string;
   features?: string[];
   outcomes?: string[];
+  hidden?: boolean;
 };
 
-export const projects: Project[] = [
+const allProjects: Project[] = [
   {
     id: "bms-bookshop",
     number: "01",
@@ -138,6 +139,7 @@ export const projects: Project[] = [
     number: "05",
     category: "Local AI Product",
     title: "ShaqoMatch AI",
+    hidden: true,
     description:
       "A local-first résumé analysis workflow that turns candidate documents into structured hiring insights using an on-device language model.",
     stack: ["Ollama", "FastAPI", "Next.js", "PostgreSQL"],
@@ -162,3 +164,5 @@ export const projects: Project[] = [
     ],
   },
 ];
+
+export const projects: Project[] = allProjects.filter((project) => !project.hidden);
